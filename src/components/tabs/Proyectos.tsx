@@ -128,7 +128,7 @@ export default function Proyectos() {
 
           <div className="flex flex-wrap gap-3">
             <a
-              href="#"
+              href="https://github.com/Macaco2593/NorthQueryLocal"
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center gap-1.5 bg-[#0e639c] hover:bg-[#1177bb] text-white px-4 py-2 rounded text-sm font-medium transition-colors"
@@ -150,7 +150,7 @@ export default function Proyectos() {
               Código
             </a>
             <a
-              href="#"
+              href="https://northquery-local.vercel.app/"
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center gap-1.5 bg-[#238636] hover:bg-[#2ea043] text-white px-4 py-2 rounded text-sm font-medium transition-colors"
