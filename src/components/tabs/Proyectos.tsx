@@ -91,6 +91,90 @@ export default function Proyectos() {
           </div>
         </div>
 
+        <div className="bg-[#1F2934] p-6 rounded-lg shadow-md border border-[#2d3748] font-mono transition-transform hover:-translate-y-1 duration-300">
+          <h3 className="text-white font-bold text-xl mb-2">
+            NorthQuery Local - Auditoría de Visibilidad en IA
+          </h3>
+          <p className="text-[#cccccc] mb-4 text-sm md:text-base leading-relaxed">
+            Plataforma full-stack de marca blanca para evaluar la preparación de
+            sitios web locales frente a buscadores de IA como ChatGPT,
+            Perplexity, Gemini y Claude. Ejecuta un motor desacoplado de 16
+            verificaciones técnicas y de contenido con jobs asíncronos
+            persistidos en PostgreSQL, reportes compartibles no indexados con
+            plan de acción a 90 días y un portal de administración para
+            agencias. Incorpora 5 herramientas públicas gratuitas, widget
+            embebible personalizable y protecciones SSRF, CSRF y rate limiting
+            por IP respaldadas por pruebas automatizadas.
+          </p>
+
+          <div className="flex flex-wrap gap-2 mb-6">
+            {[
+              "Next.js",
+              "TypeScript",
+              "Tailwind CSS",
+              "PostgreSQL (Neon)",
+              "Drizzle ORM",
+              "Vitest",
+              "Vercel",
+            ].map((tech) => (
+              <span
+                key={tech}
+                className="bg-[#37414D] text-[#4ec9b0] px-2.5 py-1 rounded-md text-xs font-mono font-semibold"
+              >
+                {tech}
+              </span>
+            ))}
+          </div>
+
+          <div className="flex flex-wrap gap-3">
+            <a
+              href="#"
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-1.5 bg-[#0e639c] hover:bg-[#1177bb] text-white px-4 py-2 rounded text-sm font-medium transition-colors"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              >
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+              Código
+            </a>
+            <a
+              href="#"
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-1.5 bg-[#238636] hover:bg-[#2ea043] text-white px-4 py-2 rounded text-sm font-medium transition-colors"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              >
+                <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <line x1="10" y1="14" x2="21" y2="3"></line>
+              </svg>
+              Demo
+            </a>
+          </div>
+        </div>
+
         <div className="bg-[#1F2934] p-6 rounded-lg shadow-md border border-[#2d3748] border-dashed font-mono opacity-70">
           <h3 className="text-gray-400 font-bold text-xl mb-2 flex items-center gap-2">
             <svg
